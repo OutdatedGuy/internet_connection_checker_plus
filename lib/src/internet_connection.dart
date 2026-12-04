@@ -333,6 +333,7 @@ class InternetConnection {
   /// Updates the status and emits it if there are listeners.
   Future<void> _maybeEmitStatusUpdate() async {
     _timerHandle?.cancel();
+    _timerHandle = null;
 
     if (!_statusController.hasListener) return;
 
@@ -357,9 +358,10 @@ class InternetConnection {
 
     // If setIntervalAndResetTimer ran (or a listener cancelled) while the
     // check above was running, it already updated the backoff state and
-    // scheduled its own timer. Touching that state or scheduling another
-    // timer here would silently undo what it just set up.
-    if (_timerVersion != timerVersion) return;
+    // scheduled its own timer. Touching that state or overwriting
+    // [_timerHandle] here would silently undo what it just set up, and would
+    // leave its timer running with nothing tracking it.
+    if (_timerVersion != timerVersion || _timerHandle != null) return;
 
     Duration nextDelay;
     final options = backoffOptions;
