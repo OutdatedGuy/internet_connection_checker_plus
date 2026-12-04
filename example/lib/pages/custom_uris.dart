@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:internet_connection_checker_plus/internet_connection_checker_plus.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CustomURIs extends StatefulWidget {
   const CustomURIs({super.key});
