@@ -1,3 +1,9 @@
+## 3.1.3
+
+- fix: drop stale in-flight check results on cancel/resubscribe in [b91ce5e](https://github.com/OutdatedGuy/internet_connection_checker_plus/commit/b91ce5e). Thanks [@mem-5514-tahara](https://github.com/mem-5514-tahara) for [#148](https://github.com/OutdatedGuy/internet_connection_checker_plus/pull/148)
+- fix: don't orphan the timer when the interval changes mid-check in [802a699](https://github.com/OutdatedGuy/internet_connection_checker_plus/commit/802a699). Thanks [@mem-5514-tahara](https://github.com/mem-5514-tahara) for [#151](https://github.com/OutdatedGuy/internet_connection_checker_plus/pull/151)
+- chore: update example app to Flutter v3.50 in [57c8d99](https://github.com/OutdatedGuy/internet_connection_checker_plus/commit/57c8d99)
+
 ## 3.1.2
 
 - fix: returning a 'Future' without 'await' inside a try block in [715e676](https://github.com/OutdatedGuy/internet_connection_checker_plus/commit/715e676)
@@ -64,7 +70,7 @@ Please read the [v3 Migration Guide](MIGRATION_V3.md) for details on updating yo
 
 ## 2.7.1
 
-- Fixed Apple Privacy Manifest File Problem in [c1e65d2](https://github.com/OutdatedGuy/internet_connection_checker_plus/commit/c1e65d2). Thanks [SalihCanBinboga](https://github.com/SalihCanBinboga) for [#72](https://github.com/OutdatedGuy/internet_connection_checker_plus/pull/72)
+- Fixed Apple Privacy Manifest File Problem in [c1e65d2](https://github.com/OutdatedGuy/internet_connection_checker_plus/commit/c1e65d2). Thanks [@SalihCanBinboga](https://github.com/SalihCanBinboga) for [#72](https://github.com/OutdatedGuy/internet_connection_checker_plus/pull/72)
 - chore: updated example app to flutter v3.29 in [db3c812](https://github.com/OutdatedGuy/internet_connection_checker_plus/commit/db3c812)
 
 ## 2.7.0
@@ -73,7 +79,7 @@ Please read the [v3 Migration Guide](MIGRATION_V3.md) for details on updating yo
 
 ## 2.6.0
 
-- feat: function to change check interval duration and reset timer in [6a4ef67](https://github.com/OutdatedGuy/internet_connection_checker_plus/commit/6a4ef67). Thanks [GenixPL](https://github.com/GenixPL) for [#63](https://github.com/OutdatedGuy/internet_connection_checker_plus/pull/63)
+- feat: function to change check interval duration and reset timer in [6a4ef67](https://github.com/OutdatedGuy/internet_connection_checker_plus/commit/6a4ef67). Thanks [@GenixPL](https://github.com/GenixPL) for [#63](https://github.com/OutdatedGuy/internet_connection_checker_plus/pull/63)
 - chore: updated example app to flutter v3.27 in [30c8b15](https://github.com/OutdatedGuy/internet_connection_checker_plus/commit/30c8b15)
 
 ## 2.5.2
